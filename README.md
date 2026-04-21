@@ -1,9 +1,30 @@
-# Ethan Siayngco
+# Flourish 2 – Analytical Visualization
 
-<img src="bmw.jpg" width="600" alt="Representative image" />
+## Dataset
+This visualization uses a cleaned dataset of Seattle Police Department officer-involved shootings. The dataset includes:
+- Subject Race
+- Fatal outcome (Yes/No)
+- Total number of incidents
 
-*Representative image by Luke Schobert via Unsplash.*
+The data was aggregated across all available years and cleaned to remove unnecessary fields such as date/time.
 
----
+## Visualization
+The visualization is a stacked bar chart created using Flourish. It compares the number of fatal and non-fatal incidents across different racial groups.
 
-I am a senior at the University of Washington Bothell pursuing a degree in Data Visualization, with an expected graduation in Spring 2026. My work focuses on transforming complex datasets into clear, engaging, and impactful visual stories. I have experience with tools such as R, ggplot2, ArcGIS, and Markdown, and I am especially interested in data storytelling, spatial analysis, and dashboard design. I enjoy combining technical and creative approaches to communicate insights in ways that are both informative and visually compelling. As I continue to grow in the field, I hope to create data-driven work that helps people better understand information and make meaningful decisions.
+## Analytical Purpose
+This visualization is designed to examine the structure and limitations of the dataset rather than tell a narrative story.
+
+Key observations:
+- There are noticeable differences in total incidents across racial groups.
+- Fatal and non-fatal outcomes vary between groups.
+- The presence of a "Not Specified" category indicates incomplete data collection.
+
+## Limitations
+- The dataset is aggregated across all years, which prevents analysis of trends over time.
+- There is no population context, making it difficult to interpret proportional impact.
+- Missing or unspecified categories reduce the reliability of conclusions.
+
+## Tools Used
+- Flourish (for visualization)
+- GitHub (for documentation and submission)
+- 
